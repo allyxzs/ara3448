@@ -1,0 +1,10 @@
+name: ara3448
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Flowers & Pollinators Soil Mixer — mixes soil for flower patches by volume: compost, drainage material, base soil and cost (ARA 3448, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3448:
+    main: src/main.cr
