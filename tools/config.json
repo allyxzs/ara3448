@@ -1,0 +1,33 @@
+{
+ "n": 3448,
+ "name": "Flowers & Pollinators Soil Mixer",
+ "function": "mixes soil for flower patches by volume: compost, drainage material, base soil and cost",
+ "palette": "#f472b6",
+ "layout": "rail",
+ "port": 34480,
+ "defaults": [
+  60.0,
+  30.0,
+  20.0,
+  0.8
+ ],
+ "result": [
+  18.0,
+  12.0,
+  30.0,
+  48.0
+ ],
+ "inputs": [
+  "Total mix (litres)",
+  "Compost (%)",
+  "Drainage material (%)",
+  "Cost per litre"
+ ],
+ "outputs": [
+  "Compost (litres)",
+  "Drainage material (litres)",
+  "Base soil (litres)",
+  "Mix cost"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"34\" r=\"16\" fill=\"#f472b6\"/><circle cx=\"34\" cy=\"56\" r=\"16\" fill=\"#f472b6\" opacity=\".75\"/><circle cx=\"86\" cy=\"56\" r=\"16\" fill=\"#f472b6\" opacity=\".75\"/><circle cx=\"60\" cy=\"58\" r=\"12\" fill=\"#fff3c4\"/><path d=\"M60 72 V106\" stroke=\"#4ade80\" stroke-width=\"7\"/></svg>"
+}
